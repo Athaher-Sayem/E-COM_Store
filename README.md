@@ -10,15 +10,14 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-production-242440?style=flat-square&logo=postgresql&logoColor=8AB8E6)](backend/README.md)
 [![Payments intentionally off](https://img.shields.io/badge/Online_payments-intentionally_off-5145cd?style=flat-square)](#scope-and-safety)
 
-[**Explore the interactive guide**](docs/feature-explorer.html) · [**Get started**](#run-locally) · [**All features**](docs/FEATURES.md) · [**Admin handbook**](frontend/ADMIN.md)
+[**Explore the interactive guide**](https://athaher-sayem.github.io/E-COM_Store/) · [**Get started**](#run-locally) · [**All features**](docs/FEATURES.md) · [**Admin handbook**](frontend/ADMIN.md)
 
 </div>
 
 > **Interactive, in two places.** Expand the sections below directly on GitHub. For searchable
 > features, keyboard-operated stack tabs, an expandable project tree, and copyable commands,
-> clone/download the repository and open **[`docs/feature-explorer.html`](docs/feature-explorer.html)**
-> in a browser. It works offline, with no install or API server. GitHub shows HTML source rather
-> than running it; this link is not a deployed live site.
+> open the **[live guide](https://athaher-sayem.github.io/E-COM_Store/)**, or `docs/feature-explorer.html` from a copy
+> of this repository. The guide works offline. The store itself is not hosted yet.
 
 ## A look inside
 
@@ -197,7 +196,7 @@ E-COM_Store/
 └── README.md                   # You are here
 ```
 
-Original static prototypes are preserved separately from the connected app. Databases, secrets,
+Databases, secrets,
 `.env`, dependency folders, build output, and private test artifacts are **not** shipped.
 
 </details>
@@ -330,3 +329,7 @@ The SQLite demo runner and Vite preview are not production servers. Follow indiv
 [Interactive guide](docs/feature-explorer.html) · [Full feature reference](docs/FEATURES.md) ·
 [Storefront guide](frontend/README.md) · [Admin handbook](frontend/ADMIN.md) ·
 [API & deployment](backend/README.md) · [Demo & photo licenses](demo/README.md)
+
+## Licence
+
+[MIT](LICENSE). The demo photos keep the licences listed with their credits.

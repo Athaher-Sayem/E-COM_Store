@@ -340,8 +340,7 @@ Sample zero tax, prices, stock, and representative photos are **not production c
 - [`demo/`](../demo/): demo-branch catalog manifest, importer, local runner, and photo-source utilities.
 - [Implementation record](superpowers/plans/2026-10-25-admin-and-general-store.md): scope,
   decisions, review fixes, and verification evidence.
-- Existing `Index.html`, root `utility.js`/`styles.css`, and `showcase-design/` are preserved static
-  prototypes, not entry points to the connected application.
+- The root `index.html` opens this guide on GitHub Pages, and `showcase-design/` is a static preview.
 - The unfinished Django attempt remains a local ignored archive, not part of this implementation.
 
 Local databases, `.env` files, generated owner credentials, dependency directories, build output,
