@@ -329,3 +329,7 @@ The SQLite demo runner and Vite preview are not production servers. Follow indiv
 [Interactive guide](docs/feature-explorer.html) · [Full feature reference](docs/FEATURES.md) ·
 [Storefront guide](frontend/README.md) · [Admin handbook](frontend/ADMIN.md) ·
 [API & deployment](backend/README.md) · [Demo & photo licenses](demo/README.md)
+
+## Licence
+
+[MIT](LICENSE). The demo photos keep the licences listed with their credits.
